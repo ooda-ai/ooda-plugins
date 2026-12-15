@@ -1,4 +1,4 @@
-# OODA plugins for Claude and Codex
+# OODA AI plugins for Claude and Codex
 
 Deploy projects to OODA Apps with domains, make images, video and audio, ask company knowledge and connected sources, and use other AI models, Experts and agents through OODA, with your data kept in OODA.
 
@@ -9,19 +9,17 @@ Generated from `integrations/` in the OODA platform repository by
 
 ```
 /plugin marketplace add ooda-ai/ooda-plugins
-/plugin install ooda@ooda-ai
+/plugin install ooda-ai@ooda-ai
 ```
 
-Then run `/mcp`, choose `plugin:ooda:ooda` and sign in with your
-OODA account, or create one in the same step. Skills: `/ooda:deploy`,
-`/ooda:domain`, `/ooda:media`, `/ooda:knowledge`, `/ooda:models`,
-`/ooda:agent`; commands `/ooda:image` and `/ooda:video`.
+Then run `/mcp`, choose `plugin:ooda-ai:ooda` and sign in with your
+OODA account, or create one in the same step. Skills: `/ooda-ai:deploy`, `/ooda-ai:domain`, `/ooda-ai:media`, `/ooda-ai:knowledge`, `/ooda-ai:models`, `/ooda-ai:agent`; commands `/ooda-ai:image` and `/ooda-ai:video`.
 
 ## Codex
 
 ```
 codex plugin marketplace add ooda-ai/ooda-plugins
-codex plugin add ooda@ooda-ai
+codex plugin add ooda-ai@ooda-ai
 codex mcp login ooda
 ```
 

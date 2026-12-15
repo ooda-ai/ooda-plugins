@@ -6,7 +6,7 @@ argument-hint: "<domain> [app]"
 
 # Custom domain for an OODA app
 
-These steps use the tools of the OODA server this plugin adds. If they are missing or say sign-in is needed, ask the person to run `/mcp`, choose `plugin:ooda:ooda` and sign in with their OODA account. They can create one in the same step.
+These steps use the tools of the OODA server this plugin adds. If they are missing or say sign-in is needed, ask the person to run `/mcp`, choose `plugin:ooda-ai:ooda` and sign in with their OODA account. They can create one in the same step.
 
 1. Find the app. Use `app_id` from `.ooda/app.json` in the project, or call
    `call_platform_operation` with operation `apps_get` and ask the person

@@ -1,4 +1,4 @@
-# OODA
+# OODA AI
 
 Deploy projects to OODA Apps with domains, make images, video and audio, ask company knowledge and connected sources, and use other AI models, Experts and agents through OODA, with your data kept in OODA.
 

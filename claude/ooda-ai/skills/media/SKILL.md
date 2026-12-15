@@ -10,7 +10,7 @@ OODA makes the media and keeps every file in the
 person's OODA media library. You save a copy into the project where it is
 needed.
 
-These steps use the tools of the OODA server this plugin adds. If they are missing or say sign-in is needed, ask the person to run `/mcp`, choose `plugin:ooda:ooda` and sign in with their OODA account. They can create one in the same step.
+These steps use the tools of the OODA server this plugin adds. If they are missing or say sign-in is needed, ask the person to run `/mcp`, choose `plugin:ooda-ai:ooda` and sign in with their OODA account. They can create one in the same step.
 
 ## Make it
 

@@ -10,7 +10,7 @@ Agents run in OODA with the tools, knowledge and channels the organization
 gave them. From here you send one a question or task and get its answer
 back. The agent does the work in OODA.
 
-These steps use the tools of the OODA server this plugin adds. If they are missing or say sign-in is needed, ask the person to run `/mcp`, choose `plugin:ooda:ooda` and sign in with their OODA account. They can create one in the same step.
+These steps use the tools of the OODA server this plugin adds. If they are missing or say sign-in is needed, ask the person to run `/mcp`, choose `plugin:ooda-ai:ooda` and sign in with their OODA account. They can create one in the same step.
 
 ## Ask or delegate
 

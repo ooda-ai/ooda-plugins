@@ -1,5 +1,5 @@
 {
-  "name": "ooda",
+  "name": "ooda-ai",
   "version": "0.1.0",
   "description": "Deploy projects to OODA Apps with domains, make images, video and audio, ask company knowledge and connected sources, and use other AI models, Experts and agents through OODA, with your data kept in OODA.",
   "author": {
@@ -23,7 +23,7 @@
   "skills": "./skills/",
   "mcpServers": "./.mcp.json",
   "interface": {
-    "displayName": "OODA",
+    "displayName": "OODA AI",
     "shortDescription": "Deploy, media and company AI",
     "longDescription": "OODA brings your OODA account into Codex. Deploy the project you are working on to OODA Apps and put it on your own domain. Make images, video, speech and music and save them into the project. Ask your company's knowledge base and connected sources, which stay in OODA, and get answers with citations. Get a second opinion from other AI models, EU-hosted and private ones included, from your organization's Experts, or from your OODA agents. Sign in once with your OODA account, or create one in the same step.",
     "developerName": "OODA AI",

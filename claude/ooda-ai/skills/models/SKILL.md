@@ -10,7 +10,7 @@ OODA runs many AI models and the organization's own Experts (models set up
 with the organization's instructions and knowledge). Each is billed to the
 person's OODA project.
 
-These steps use the tools of the OODA server this plugin adds. If they are missing or say sign-in is needed, ask the person to run `/mcp`, choose `plugin:ooda:ooda` and sign in with their OODA account. They can create one in the same step.
+These steps use the tools of the OODA server this plugin adds. If they are missing or say sign-in is needed, ask the person to run `/mcp`, choose `plugin:ooda-ai:ooda` and sign in with their OODA account. They can create one in the same step.
 
 1. Call `list_models` to find the model. Filter with `search` (a name, or a
    word such as "invoice") and `kind` (`text`, `image`, `video`, `audio`,

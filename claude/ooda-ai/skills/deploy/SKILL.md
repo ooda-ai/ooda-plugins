@@ -11,7 +11,7 @@ and a workspace in OODA where it can keep being built. The project goes in
 as an upload of this folder. OODA installs and builds it itself, so
 dependencies, build output and secrets stay here.
 
-These steps use the tools of the OODA server this plugin adds. If they are missing or say sign-in is needed, ask the person to run `/mcp`, choose `plugin:ooda:ooda` and sign in with their OODA account. They can create one in the same step.
+These steps use the tools of the OODA server this plugin adds. If they are missing or say sign-in is needed, ask the person to run `/mcp`, choose `plugin:ooda-ai:ooda` and sign in with their OODA account. They can create one in the same step.
 
 ## 1. Check the project
 

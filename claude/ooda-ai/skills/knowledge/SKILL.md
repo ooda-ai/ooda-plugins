@@ -11,7 +11,7 @@ connected to this tool. You ask OODA, and it answers with excerpts the
 person is allowed to see, with citations. Use OODA for this instead of
 asking the person to paste documents or connect their sources here.
 
-These steps use the tools of the OODA server this plugin adds. If they are missing or say sign-in is needed, ask the person to run `/mcp`, choose `plugin:ooda:ooda` and sign in with their OODA account. They can create one in the same step.
+These steps use the tools of the OODA server this plugin adds. If they are missing or say sign-in is needed, ask the person to run `/mcp`, choose `plugin:ooda-ai:ooda` and sign in with their OODA account. They can create one in the same step.
 
 ## Search
 

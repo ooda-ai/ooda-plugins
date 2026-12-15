@@ -7,8 +7,8 @@
   "description": "Deploy projects to OODA Apps with domains, make images, video and audio, ask company knowledge and connected sources, and use other AI models, Experts and agents through OODA, with your data kept in OODA.",
   "plugins": [
     {
-      "name": "ooda",
-      "source": "./claude/ooda",
+      "name": "ooda-ai",
+      "source": "./claude/ooda-ai",
       "description": "Deploy projects to OODA Apps with domains, make images, video and audio, ask company knowledge and connected sources, and use other AI models, Experts and agents through OODA, with your data kept in OODA.",
       "version": "0.1.0"
     }
