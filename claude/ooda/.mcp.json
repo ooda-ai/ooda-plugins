@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ooda": {
+      "type": "http",
+      "url": "https://platform.ooda.ai/mcp"
+    }
+  }
+}

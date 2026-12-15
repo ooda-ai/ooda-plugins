@@ -1,0 +1,20 @@
+{
+  "name": "ooda-ai",
+  "interface": {
+    "displayName": "OODA AI"
+  },
+  "plugins": [
+    {
+      "name": "ooda",
+      "source": {
+        "source": "local",
+        "path": "./codex/ooda"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

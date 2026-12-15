@@ -1,0 +1,29 @@
+{
+  "name": "ooda",
+  "version": "0.1.0",
+  "description": "Deploy projects to OODA Apps with domains, make images, video and audio, ask company knowledge and connected sources, and use other AI models, Experts and agents through OODA, with your data kept in OODA.",
+  "author": {
+    "name": "OODA AI",
+    "url": "https://ooda.ai"
+  },
+  "homepage": "https://ooda.ai",
+  "repository": "https://github.com/ooda-ai/ooda-plugins",
+  "keywords": [
+    "ooda",
+    "deploy",
+    "hosting",
+    "domains",
+    "images",
+    "video",
+    "knowledge",
+    "agents",
+    "models",
+    "mcp"
+  ],
+  "displayName": "OODA",
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://github.com/ooda-ai/ooda-plugins",
+  "supportUrl": "https://ooda.ai/contact",
+  "privacyPolicyUrl": "https://ooda.ai/privacy",
+  "termsOfServiceUrl": "https://ooda.ai/terms"
+}
