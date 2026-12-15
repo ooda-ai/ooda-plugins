@@ -20,10 +20,6 @@
     "models",
     "mcp"
   ],
-  "displayName": "OODA",
-  "icon": "./assets/icon.png",
-  "documentationUrl": "https://github.com/ooda-ai/ooda-plugins",
-  "supportUrl": "https://ooda.ai/contact",
-  "privacyPolicyUrl": "https://ooda.ai/privacy",
-  "termsOfServiceUrl": "https://ooda.ai/terms"
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://ooda.ai/privacy"
 }

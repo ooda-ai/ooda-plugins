@@ -24,7 +24,7 @@ Settings › Connected apps.
 
 ## What leaves your computer
 
-Only what a task needs. To deploy, the plugin's packer lists the files
+Only what a task needs. To deploy, the plugin lists the files
 first, then sends the project once to a one-time OODA upload address. It
 always leaves out `.env` files, keys, credentials, `.git`,
 dependencies and build output, and honours `.gitignore`.

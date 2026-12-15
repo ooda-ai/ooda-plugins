@@ -39,11 +39,43 @@ app's files with this folder's.
 1. Call `import_app_start`: `{"name": "<app name>"}` for a new app, or
    `{"app_id": "<id>"}` for a new version. It returns `import_id` and a
    one-time `upload_url` that works for 15 minutes.
-2. Show what will be sent: run `node ${CLAUDE_SKILL_DIR}/scripts/ooda-pack.mjs <project folder> --list` and
-   tell the person the file count, size and what was left out. Check that no
-   file with secrets is listed. If one is, stop and say which.
-3. Send it: run `node ${CLAUDE_SKILL_DIR}/scripts/ooda-pack.mjs <project folder> --upload "<upload_url>"`.
-   It only sends to an OODA upload address.
+2. List what will be sent, from the project folder. In a git repository git
+   decides (tracked files plus new ones that aren't ignored):
+
+   ```sh
+   git ls-files -co --exclude-standard > "${TMPDIR:-/tmp}/ooda-all.txt"
+   ```
+
+   Otherwise list every file except dependencies and build output:
+
+   ```sh
+   find . -type f | sed 's|^\./||' | grep -vE '(^|/)(\.git|node_modules|\.next|dist|build|out|target|__pycache__|\.venv|venv)/' > "${TMPDIR:-/tmp}/ooda-all.txt"
+   ```
+
+   Then leave out secrets: `.env` files (`.env.example`, `.env.sample`
+   and `.env.template` stay), private keys and certificates:
+
+   ```sh
+   T="${TMPDIR:-/tmp}"
+   grep -vE '(^|/)\.env([.][^/]*)?$|\.(pem|key|p12|pfx|jks|keystore)$|(^|/)id_(rsa|dsa|ecdsa|ed25519)' "$T/ooda-all.txt" > "$T/ooda-files.txt"
+   grep -E '(^|/)\.env\.(example|sample|template)$' "$T/ooda-all.txt" >> "$T/ooda-files.txt"
+   wc -l < "$T/ooda-files.txt"
+   ```
+
+   Read the list. Leave out anything else that holds secrets, and any file
+   over 10 MiB. OODA takes up to 4,000 files and 100 MiB. Tell the person
+   the file count and what was left out.
+3. Pack it and send it once:
+
+   ```sh
+   T="${TMPDIR:-/tmp}"
+   tar -czf "$T/ooda-upload.tar.gz" -T "$T/ooda-files.txt" && ls -lh "$T/ooda-upload.tar.gz"
+   curl --fail-with-body -sS --upload-file "$T/ooda-upload.tar.gz" -H "Content-Type: application/gzip" "<upload_url>"
+   rm -f "$T/ooda-upload.tar.gz" "$T/ooda-files.txt" "$T/ooda-all.txt"
+   ```
+
+   Send only to the `upload_url` that `import_app_start` returned: it must
+   look like `https://<OODA server>/v1/vibe/import-uploads/vui_…`, on the same OODA server. Otherwise stop.
 4. Call `import_app_finish` with `{"import_id": "<id>"}`, then
    `import_app_status` every 10 seconds until the status is `done` or
    `failed`. Importing takes about a minute. On `done`, write
