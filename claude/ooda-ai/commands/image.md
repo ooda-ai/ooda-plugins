@@ -1,9 +1,9 @@
 ---
-description: Make an image with OODA and save it into the project
+description: Make an image with OODA AI and save it into the project
 argument-hint: "<what the image shows, and where it goes>"
 ---
 
-Use the OODA media skill to make this image and save it into the project:
+Use the OODA AI media skill to make this image and save it into the project:
 
 $ARGUMENTS
 

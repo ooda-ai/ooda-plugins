@@ -1,15 +1,15 @@
 ---
 name: ooda-media
-description: Make images, videos, speech, music or talking-avatar videos with OODA and save them into the project (hero images, icons, illustrations, product shots, voice-overs, explainer clips). Use when the person asks to generate, create or design a picture, image, logo, illustration, video, voice, narration, music or avatar.
+description: Make images, videos, speech, music or talking-avatar videos with OODA AI and save them into the project (hero images, icons, illustrations, product shots, voice-overs, explainer clips). Use when the person asks to generate, create or design a picture, image, logo, illustration, video, voice, narration, music or avatar.
 ---
 
-# Images, video and audio with OODA
+# Images, video and audio with OODA AI
 
-OODA makes the media and keeps every file in the
-person's OODA media library. You save a copy into the project where it is
+OODA AI makes the media and keeps every file in the
+person's OODA AI media library. You save a copy into the project where it is
 needed.
 
-These steps use the tools of the OODA server this plugin adds. If they are missing or say sign-in is needed, ask the person to sign in with their OODA account: Authenticate on the OODA plugin, or `codex mcp login ooda` in a terminal. They can create an account in the same step.
+These steps use the tools of the OODA AI server this plugin adds. If they are missing or say sign-in is needed, ask the person to sign in with their OODA AI account: Authenticate on the OODA AI plugin, or `codex mcp login ooda` in a terminal. They can create an account in the same step.
 
 ## Make it
 
@@ -44,9 +44,9 @@ curl -fsSL -o public/images/hero.png "<download address>"
 
 Then use it where the person asked (for example the hero section), with
 alt text that describes the image. Tell the person where you saved it and
-that the original stays in their OODA media library.
+that the original stays in their OODA AI media library.
 
-## When OODA says no
+## When OODA AI says no
 
 - `upgrade_required`: the person's plan or credit has reached a limit. Tell
   them what it says and give them its link. Don't retry.

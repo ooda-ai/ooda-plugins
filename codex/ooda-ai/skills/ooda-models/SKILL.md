@@ -1,15 +1,15 @@
 ---
 name: ooda-models
-description: Get a second opinion or a hand from another AI model through OODA, including EU-hosted and private models and the organization's own Experts, or compare models on a task. Use when the person asks what another model thinks, asks to compare models, wants a model that keeps data in the EU or private, or names an OODA Expert.
+description: Get a second opinion or a hand from another AI model through OODA AI, including EU-hosted and private models and the organization's own Experts, or compare models on a task. Use when the person asks what another model thinks, asks to compare models, wants a model that keeps data in the EU or private, or names an OODA AI Expert.
 ---
 
-# Other models and Experts through OODA
+# Other models and Experts through OODA AI
 
-OODA runs many AI models and the organization's own Experts (models set up
+OODA AI runs many AI models and the organization's own Experts (models set up
 with the organization's instructions and knowledge). Each is billed to the
-person's OODA project.
+person's OODA AI project.
 
-These steps use the tools of the OODA server this plugin adds. If they are missing or say sign-in is needed, ask the person to sign in with their OODA account: Authenticate on the OODA plugin, or `codex mcp login ooda` in a terminal. They can create an account in the same step.
+These steps use the tools of the OODA AI server this plugin adds. If they are missing or say sign-in is needed, ask the person to sign in with their OODA AI account: Authenticate on the OODA AI plugin, or `codex mcp login ooda` in a terminal. They can create an account in the same step.
 
 1. Call `list_models` to find the model. Filter with `search` (a name, or a
    word such as "invoice") and `kind` (`text`, `image`, `video`, `audio`,
@@ -25,5 +25,5 @@ These steps use the tools of the OODA server this plugin adds. If they are missi
    agree or disagree. When comparing, ask each model the same prompt and
    show the differences briefly.
 
-`get_account` shows the credit left. If OODA answers `upgrade_required`,
+`get_account` shows the credit left. If OODA AI answers `upgrade_required`,
 tell the person what it says and give them its link.

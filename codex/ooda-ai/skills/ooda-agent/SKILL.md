@@ -1,15 +1,15 @@
 ---
 name: ooda-agent
-description: Ask the person's OODA agents a question or hand one a task. OODA agents are AI assistants that run in OODA with the organization's tools, knowledge and channels. Use when the person mentions an OODA agent by name, asks to delegate to one, or asks what their agents can do.
+description: Ask the person's OODA AI agents a question or hand one a task. OODA AI agents are AI assistants that run in OODA AI with the organization's tools, knowledge and channels. Use when the person mentions an OODA AI agent by name, asks to delegate to one, or asks what their agents can do.
 ---
 
-# OODA agents
+# OODA AI agents
 
-Agents run in OODA with the tools, knowledge and channels the organization
+Agents run in OODA AI with the tools, knowledge and channels the organization
 gave them. From here you send one a question or task and get its answer
-back. The agent does the work in OODA.
+back. The agent does the work in OODA AI.
 
-These steps use the tools of the OODA server this plugin adds. If they are missing or say sign-in is needed, ask the person to sign in with their OODA account: Authenticate on the OODA plugin, or `codex mcp login ooda` in a terminal. They can create an account in the same step.
+These steps use the tools of the OODA AI server this plugin adds. If they are missing or say sign-in is needed, ask the person to sign in with their OODA AI account: Authenticate on the OODA AI plugin, or `codex mcp login ooda` in a terminal. They can create an account in the same step.
 
 ## Ask or delegate
 
@@ -22,14 +22,14 @@ These steps use the tools of the OODA server this plugin adds. If they are missi
 
 ## Setting up or changing an agent
 
-Agents are created, changed, started and stopped in OODA's Agent editor,
+Agents are created, changed, started and stopped in OODA AI's Agent editor,
 not from here, because an agent can act on its own and some are billed
 while they run. Help the person decide what the agent should do and draft
-its instructions, then give them the link to their OODA project from
+its instructions, then give them the link to their OODA AI project from
 `get_account` to set it up there.
 
 Workflows the agents use are listed by `list_platform_operations` under
 "workflows".
 
-If OODA answers `upgrade_required`, tell the person what it says and give
+If OODA AI answers `upgrade_required`, tell the person what it says and give
 them its link.

@@ -1,7 +1,7 @@
 {
   "name": "ooda-ai",
   "version": "0.1.0",
-  "description": "Deploy projects to OODA Apps with domains, make images, video and audio, ask company knowledge and connected sources, and use other AI models, Experts and agents through OODA, with your data kept in OODA.",
+  "description": "Deploy projects to OODA AI Apps with domains, make images, video and audio, ask company knowledge and connected sources, and use other AI models, Experts and agents through OODA AI, with your data kept in OODA AI.",
   "author": {
     "name": "OODA AI",
     "url": "https://ooda.ai"
@@ -25,7 +25,7 @@
   "interface": {
     "displayName": "OODA AI",
     "shortDescription": "Deploy, media and company AI",
-    "longDescription": "OODA brings your OODA account into Codex. Deploy the project you are working on to OODA Apps and put it on your own domain. Make images, video, speech and music and save them into the project. Ask your company's knowledge base and connected sources, which stay in OODA, and get answers with citations. Get a second opinion from other AI models, EU-hosted and private ones included, from your organization's Experts, or from your OODA agents. Sign in once with your OODA account, or create one in the same step.",
+    "longDescription": "OODA AI brings your OODA AI account into Codex. Deploy the project you are working on to OODA AI Apps and put it on your own domain. Make images, video, speech and music and save them into the project. Ask your company's knowledge base and connected sources, which stay in OODA AI, and get answers with citations. Get a second opinion from other AI models, EU-hosted and private ones included, from your organization's Experts, or from your OODA AI agents. Sign in once with your OODA AI account, or create one in the same step.",
     "developerName": "OODA AI",
     "category": "Developer Tools",
     "capabilities": [
@@ -38,9 +38,9 @@
     "privacyPolicyURL": "https://ooda.ai/privacy",
     "termsOfServiceURL": "https://ooda.ai/terms",
     "defaultPrompt": [
-      "Deploy this project to OODA and give me the live address",
-      "Make a hero image for this page with OODA",
-      "What do our documents in OODA say about this?"
+      "Deploy this project to OODA AI and give me the live address",
+      "Make a hero image for this page with OODA AI",
+      "What do our documents in OODA AI say about this?"
     ],
     "brandColor": "#000000",
     "brandColorDark": "#FFFFFF",

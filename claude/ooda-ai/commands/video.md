@@ -1,9 +1,9 @@
 ---
-description: Make a video clip with OODA and save it into the project
+description: Make a video clip with OODA AI and save it into the project
 argument-hint: "<what the video shows>"
 ---
 
-Use the OODA media skill to make this video and save it into the project:
+Use the OODA AI media skill to make this video and save it into the project:
 
 $ARGUMENTS
 

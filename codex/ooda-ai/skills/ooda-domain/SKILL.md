@@ -1,11 +1,11 @@
 ---
 name: ooda-domain
-description: Put an OODA app on the person's own domain (www.example.com or a subdomain) and tell them the DNS records to add. Use when the person asks to connect, add or check a custom domain for an app hosted on OODA.
+description: Put an OODA AI app on the person's own domain (www.example.com or a subdomain) and tell them the DNS records to add. Use when the person asks to connect, add or check a custom domain for an app hosted on OODA AI.
 ---
 
-# Custom domain for an OODA app
+# Custom domain for an OODA AI app
 
-These steps use the tools of the OODA server this plugin adds. If they are missing or say sign-in is needed, ask the person to sign in with their OODA account: Authenticate on the OODA plugin, or `codex mcp login ooda` in a terminal. They can create an account in the same step.
+These steps use the tools of the OODA AI server this plugin adds. If they are missing or say sign-in is needed, ask the person to sign in with their OODA AI account: Authenticate on the OODA AI plugin, or `codex mcp login ooda` in a terminal. They can create an account in the same step.
 
 1. Find the app. Use `app_id` from `.ooda/app.json` in the project, or call
    `call_platform_operation` with operation `apps_get` and ask the person
@@ -31,5 +31,5 @@ These steps use the tools of the OODA server this plugin adds. If they are missi
 Removing a domain (`apps_app_id_custom_domain_delete`) takes the site off
 that domain. Ask the person first, then call with `"confirm": true`.
 
-If OODA answers `upgrade_required`, tell the person what it says and give
+If OODA AI answers `upgrade_required`, tell the person what it says and give
 them its link.
